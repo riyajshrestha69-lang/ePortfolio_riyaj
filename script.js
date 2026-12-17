@@ -38,6 +38,23 @@ document.querySelectorAll("[data-portrait-cycle]").forEach((avatar) => {
   avatar.addEventListener("blur", stopPortraitCycle);
 });
 
+const themeToggle = document.querySelector("#themeToggle");
+const themeToggleIcon = themeToggle.querySelector(".theme-toggle-icon");
+const themeToggleText = themeToggle.querySelector(".theme-toggle-text");
+
+themeToggle.addEventListener("click", () => {
+  const isDark = document.documentElement.dataset.theme !== "dark";
+  const nextTheme = isDark ? "dark" : "light";
+  const nextLabel = isDark ? "Switch to light mode" : "Switch to dark mode";
+
+  document.documentElement.dataset.theme = nextTheme;
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+  themeToggle.setAttribute("aria-label", nextLabel);
+  themeToggle.title = nextLabel;
+  themeToggleIcon.textContent = isDark ? "☀" : "☾";
+  themeToggleText.textContent = isDark ? "Light mode" : "Dark mode";
+});
+
 const styleToggle = document.querySelector("#styleToggle");
 const stylePlayground = document.querySelector("#stylePlayground");
 

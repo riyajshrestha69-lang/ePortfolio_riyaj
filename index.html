@@ -15,12 +15,16 @@
 <body>
   <header class="site-header">
     <nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
-      <a class="navbar-brand brand" href="#home"><span class="brand-mark">&lt;/&gt;</span> dev.portfolio</a>
+      <a class="navbar-brand brand" href="#home"><span class="brand-mark">&lt;/&gt;</span> Riyaj Shrestha</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+        <span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-text">Dark mode</span>
+      </button>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="portfolioNav">
         <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
           <li class="nav-item"><a class="nav-link" href="#full-stack">Full stack</a></li>
           <li class="nav-item"><a class="nav-link" href="#html">HTML</a></li>
           <li class="nav-item"><a class="nav-link" href="#css">CSS</a></li>
@@ -60,6 +64,28 @@
         <div class="floating-tag tag-css">CSS <span>style</span></div>
         <div class="floating-tag tag-js">JS <span>interaction</span></div>
       </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-content">
+        <div class="about-copy">
+          <p class="eyebrow">ABOUT ME</p>
+          <h2>Hi, I’m <span class="highlight">Riyaj Shrestha.</span></h2>
+          <p>I’m a full stack developer studying for a Bachelor’s degree in Information Technology at ISMT College. I enjoy building thoughtful web experiences and learning how each part of the stack works together.</p>
+          <a class="text-link" href="#full-stack">More about full stack development <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="about-portrait">
+          <img src="Untitled design_20261217_144408_0000.png" alt="Riyaj Shrestha, full stack developer and IT student">
+          <span class="portrait-caption">RIYAJ SHRESTHA · ISMT</span>
+        </div>
+      </div>
+      <svg class="portrait-mask" aria-hidden="true" focusable="false">
+        <defs>
+          <clipPath id="portrait-cutout" clipPathUnits="objectBoundingBox">
+            <path d="M.49 .085 C.55 .085 .59 .098 .63 .12 C.68 .15 .70 .19 .71 .23 C.73 .27 .73 .31 .71 .35 C.70 .39 .68 .42 .65 .45 C.64 .47 .65 .49 .68 .50 C.73 .51 .81 .53 .86 .56 C.90 .59 .91 .64 .92 .71 C.93 .79 .94 .89 .96 1 L.06 1 C.08 .93 .09 .86 .10 .78 C.11 .70 .12 .63 .15 .59 C.17 .56 .22 .54 .27 .52 C.30 .50 .32 .47 .32 .45 C.28 .42 .26 .39 .25 .35 C.24 .32 .25 .29 .26 .27 C.25 .23 .27 .19 .30 .16 C.34 .12 .39 .095 .44 .088 C.46 .086 .48 .085 .49 .085 Z"/>
+          </clipPath>
+        </defs>
+      </svg>
     </section>
 
     <section class="portfolio-section section-fullstack" id="full-stack">
@@ -200,7 +226,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span> dev.portfolio</a>
+      <a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span> Riyaj Shrestha</a>
       <div class="author-credit footer-author">
         <button class="author-avatar" type="button" data-portrait-cycle aria-label="Portrait of Riyaj Shrestha. Hover or focus to view the other portraits.">
           <img src="DorkDiaries-Maker-CozyWinter.png" alt="Illustrated portrait of Riyaj Shrestha">
